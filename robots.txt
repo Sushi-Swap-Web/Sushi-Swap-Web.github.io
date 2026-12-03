@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Sushi-Swap-Web.github.io/sitemap.xml
